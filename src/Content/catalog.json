@@ -1,0 +1,129 @@
+{
+  "brand": "Mazaya Boutique by Rana",
+  "contactMode": "instagram",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "https://www.instagram.com/mazaya_boutiquee/",
+  "hours": "Confirm showroom hours with the boutique",
+  "hero": "/images/photo-d2c48d86c5004ced.jpg",
+  "story": "/images/photo-17e633241f19de7d.jpg",
+  "galleryImages": [
+    "/images/photo-0aa8befb56d5771f.jpg",
+    "/images/photo-d2c48d86c5004ced.jpg",
+    "/images/photo-6b34f97014f811f7.jpg",
+    "/images/photo-9bf20ffb7290218b.jpg",
+    "/images/photo-4f566a24856d7a7c.jpg",
+    "/images/photo-17e633241f19de7d.jpg"
+  ],
+  "products": [
+    {
+      "id": "striped-collared-knit",
+      "name": "Striped Collared Knit",
+      "collection": "Knitwear",
+      "audience": "The edit",
+      "family": "",
+      "description": "Red-and-cream, dark-and-cream and neutral striped collared knit tops shown on hangers. This is a photographed reference; confirm price, sizing, materials and current options with the boutique.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the boutique"
+      ],
+      "images": [
+        "/images/photo-0aa8befb56d5771f.jpg"
+      ],
+      "source": "https://www.instagram.com/mazaya_boutiquee/reel/DfwrxncIoXh/"
+    },
+    {
+      "id": "grey-belted-coat",
+      "name": "Grey Belted Coat",
+      "collection": "Outerwear",
+      "audience": "The edit",
+      "family": "",
+      "description": "A grey-toned belted coat with a broad pale textured collar and matching cuffs. This is a photographed reference; confirm price, sizing, materials and current options with the boutique.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the boutique"
+      ],
+      "images": [
+        "/images/photo-d2c48d86c5004ced.jpg"
+      ],
+      "source": "https://www.instagram.com/mazaya_boutiquee/reel/Df48f3goB60/"
+    },
+    {
+      "id": "burgundy-coordinates",
+      "name": "Burgundy Coordinates",
+      "collection": "Coordinates",
+      "audience": "The edit",
+      "family": "",
+      "description": "A burgundy-coloured outfit reference shown close up on hangers. Ask which pictured pieces are included. This is a photographed reference; confirm price, sizing, materials and current options with the boutique.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the boutique"
+      ],
+      "images": [
+        "/images/photo-6b34f97014f811f7.jpg"
+      ],
+      "source": "https://www.instagram.com/mazaya_boutiquee/reel/DfpvaxXp-U3/"
+    },
+    {
+      "id": "chocolate-collar-coat",
+      "name": "Chocolate Collar Coat",
+      "collection": "Outerwear",
+      "audience": "The edit",
+      "family": "",
+      "description": "A chocolate-coloured coat with a pale contrasting collar and textured-looking cuff trim, shown with a white shirt. This is a photographed reference; confirm price, sizing, materials and current options with the boutique.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the boutique"
+      ],
+      "images": [
+        "/images/photo-9bf20ffb7290218b.jpg"
+      ],
+      "source": "https://www.instagram.com/mazaya_boutiquee/reel/DfpnG84oEt3/"
+    },
+    {
+      "id": "textured-layer-edit",
+      "name": "Textured Layer Edit",
+      "collection": "Knitwear",
+      "audience": "The edit",
+      "family": "",
+      "description": "A rack of textured-looking cream, pink, blue and neutral layers. Select a pictured colour when asking for details. This is a photographed reference; confirm price, sizing, materials and current options with the boutique.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the boutique"
+      ],
+      "images": [
+        "/images/photo-4f566a24856d7a7c.jpg"
+      ],
+      "source": "https://www.instagram.com/mazaya_boutiquee/reel/Df2fHbaI6jg/"
+    },
+    {
+      "id": "burgundy-embroidered-jacket",
+      "name": "Burgundy Embroidered Jacket",
+      "collection": "Outerwear",
+      "audience": "The edit",
+      "family": "",
+      "description": "A burgundy hooded jacket with floral-looking decoration near the hem, styled over a white top and blue jeans. This is a photographed reference; confirm price, sizing, materials and current options with the boutique.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm with the boutique"
+      ],
+      "images": [
+        "/images/photo-17e633241f19de7d.jpg"
+      ],
+      "source": "https://www.instagram.com/mazaya_boutiquee/reel/DfmqTPvI_-a/"
+    }
+  ],
+  "services": [],
+  "branches": [
+    {
+      "name": "Hadath, Jamous Street, Beirut",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mazaya+Boutique+Hadath+Jamous+Street"
+    }
+  ]
+}

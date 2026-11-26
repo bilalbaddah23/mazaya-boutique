@@ -1,0 +1,180 @@
+{
+  "brand": "Mazaya Boutique by Rana",
+  "handle": "mazaya_boutiquee",
+  "instagram": "https://www.instagram.com/mazaya_boutiquee/",
+  "contactMode": "instagram",
+  "phone": "",
+  "displayPhone": "",
+  "followersDisplay": "54.8K",
+  "followersObserved": 54800,
+  "latestVisiblePost": "2026-11-18",
+  "researchDate": "2026-11-26",
+  "profileBio": "Mazaya Boutiquee by Rana. Phone76775159. Showroom: Beirut/Hadath-Jamous Street.",
+  "bioLinks": [
+    "https://wa.link/gc8lv1",
+    "https://www.threads.com/@mazaya_boutiquee"
+  ],
+  "branches": [
+    {
+      "name": "Hadath, Jamous Street, Beirut",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Mazaya+Boutique+Hadath+Jamous+Street"
+    }
+  ],
+  "about": "Mazaya Boutique by Rana presents clothing and seasonal layers from its showroom on Jamous Street in Hadath, Beirut. Browse the photographed references and contact the boutique to confirm your selection.",
+  "hours": "Confirm showroom hours with the boutique",
+  "heroImage": "C:\\Projects\\prospect-research\\nov22-ten-b\\mazaya-boutique\\assets\\6e6937739c8c81b8.jpg",
+  "storyImage": "C:\\Projects\\prospect-research\\nov22-ten-b\\mazaya-boutique\\assets\\fe8e1e3f3c629b01.jpg",
+  "galleryImages": [
+    "C:\\Projects\\prospect-research\\nov22-ten-b\\mazaya-boutique\\assets\\288f02ef8d08da63.jpg",
+    "C:\\Projects\\prospect-research\\nov22-ten-b\\mazaya-boutique\\assets\\6e6937739c8c81b8.jpg",
+    "C:\\Projects\\prospect-research\\nov22-ten-b\\mazaya-boutique\\assets\\9d79dd6cd3d07703.jpg",
+    "C:\\Projects\\prospect-research\\nov22-ten-b\\mazaya-boutique\\assets\\e64f56c0b252ee10.jpg",
+    "C:\\Projects\\prospect-research\\nov22-ten-b\\mazaya-boutique\\assets\\ef14718389b489b1.jpg",
+    "C:\\Projects\\prospect-research\\nov22-ten-b\\mazaya-boutique\\assets\\fe8e1e3f3c629b01.jpg"
+  ],
+  "products": [
+    {
+      "id": "striped-collared-knit",
+      "name": "Striped Collared Knit",
+      "category": "Knitwear",
+      "description": "Red-and-cream, dark-and-cream and neutral striped collared knit tops shown on hangers. This is a photographed reference; confirm price, sizing, materials and current options with the boutique.",
+      "images": [
+        "C:\\Projects\\prospect-research\\nov22-ten-b\\mazaya-boutique\\assets\\288f02ef8d08da63.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/mazaya_boutiquee/reel/DfwrxncIoXh/",
+      "price": null,
+      "sizes": [
+        "Confirm with the boutique"
+      ]
+    },
+    {
+      "id": "grey-belted-coat",
+      "name": "Grey Belted Coat",
+      "category": "Outerwear",
+      "description": "A grey-toned belted coat with a broad pale textured collar and matching cuffs. This is a photographed reference; confirm price, sizing, materials and current options with the boutique.",
+      "images": [
+        "C:\\Projects\\prospect-research\\nov22-ten-b\\mazaya-boutique\\assets\\6e6937739c8c81b8.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/mazaya_boutiquee/reel/Df48f3goB60/",
+      "price": null,
+      "sizes": [
+        "Confirm with the boutique"
+      ]
+    },
+    {
+      "id": "burgundy-coordinates",
+      "name": "Burgundy Coordinates",
+      "category": "Coordinates",
+      "description": "A burgundy-coloured outfit reference shown close up on hangers. Ask which pictured pieces are included. This is a photographed reference; confirm price, sizing, materials and current options with the boutique.",
+      "images": [
+        "C:\\Projects\\prospect-research\\nov22-ten-b\\mazaya-boutique\\assets\\9d79dd6cd3d07703.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/mazaya_boutiquee/reel/DfpvaxXp-U3/",
+      "price": null,
+      "sizes": [
+        "Confirm with the boutique"
+      ]
+    },
+    {
+      "id": "chocolate-collar-coat",
+      "name": "Chocolate Collar Coat",
+      "category": "Outerwear",
+      "description": "A chocolate-coloured coat with a pale contrasting collar and textured-looking cuff trim, shown with a white shirt. This is a photographed reference; confirm price, sizing, materials and current options with the boutique.",
+      "images": [
+        "C:\\Projects\\prospect-research\\nov22-ten-b\\mazaya-boutique\\assets\\e64f56c0b252ee10.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/mazaya_boutiquee/reel/DfpnG84oEt3/",
+      "price": null,
+      "sizes": [
+        "Confirm with the boutique"
+      ]
+    },
+    {
+      "id": "textured-layer-edit",
+      "name": "Textured Layer Edit",
+      "category": "Knitwear",
+      "description": "A rack of textured-looking cream, pink, blue and neutral layers. Select a pictured colour when asking for details. This is a photographed reference; confirm price, sizing, materials and current options with the boutique.",
+      "images": [
+        "C:\\Projects\\prospect-research\\nov22-ten-b\\mazaya-boutique\\assets\\ef14718389b489b1.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/mazaya_boutiquee/reel/Df2fHbaI6jg/",
+      "price": null,
+      "sizes": [
+        "Confirm with the boutique"
+      ]
+    },
+    {
+      "id": "burgundy-embroidered-jacket",
+      "name": "Burgundy Embroidered Jacket",
+      "category": "Outerwear",
+      "description": "A burgundy hooded jacket with floral-looking decoration near the hem, styled over a white top and blue jeans. This is a photographed reference; confirm price, sizing, materials and current options with the boutique.",
+      "images": [
+        "C:\\Projects\\prospect-research\\nov22-ten-b\\mazaya-boutique\\assets\\fe8e1e3f3c629b01.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/mazaya_boutiquee/reel/DfmqTPvI_-a/",
+      "price": null,
+      "sizes": [
+        "Confirm with the boutique"
+      ]
+    }
+  ],
+  "websiteCheck": {
+    "result": "No independent official website found in reviewed sources",
+    "primary": "Primary public Instagram profile reviewed on 2026-11-26. Only WhatsApp and Threads links; no shop URL observed.",
+    "boundedSearches": [
+      "\"mazaya_boutiquee\" website shop",
+      "\"76775159\" shop website"
+    ],
+    "sources": [
+      "https://www.instagram.com/mazaya_boutiquee/"
+    ],
+    "caveat": "An unlisted website cannot be ruled out."
+  },
+  "contactEvidence": "Profile phone and WhatsApp short link observed, but resolved recipient not independently checked; use official Instagram enquiry channel.",
+  "priceEvidence": "A cover has a dollar-sign price without explicit currency or full reference verification. No USD prices asserted; confirm directly.",
+  "imageCaution": "Public Reel cover still images only; no frames extracted or videos embedded. Travel, sayings and old promotional photos excluded.",
+  "imageSources": [
+    {
+      "file": "C:\\Projects\\prospect-research\\nov22-ten-b\\mazaya-boutique\\assets\\288f02ef8d08da63.jpg",
+      "post": "https://www.instagram.com/mazaya_boutiquee/reel/DfwrxncIoXh/",
+      "alt": "Striped Collared Knit — public Reel cover published by Mazaya Boutique by Rana",
+      "sha256": "0e81eb8246b1e2bdfcf26a1b02283d0db14c38d4bb5a4c43722d036565f2b296",
+      "assetUrl": "https://scontent.cdninstagram.com/v/t51.71878-15/912348173_3627345707432516_299484348254553215_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=7A2d6cxnoSEQ7kNvwH5C-GT&_nc_oc=Adox2LR5v0YkGs8aLI8-46QJUvykywLdufQpYQmwxho9rwYnNLo5nhUCgkpoZYcWjzY&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=KnEoF7-8ZV5o65eUmesFSA&_nc_ss=7b789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQTFnwlebWt3yESKVBVWKmB2NOhmbPoJfEEvrqPah1fPQA&oe=6B0E0DA0"
+    },
+    {
+      "file": "C:\\Projects\\prospect-research\\nov22-ten-b\\mazaya-boutique\\assets\\6e6937739c8c81b8.jpg",
+      "post": "https://www.instagram.com/mazaya_boutiquee/reel/Df48f3goB60/",
+      "alt": "Grey Belted Coat — public Reel cover published by Mazaya Boutique by Rana",
+      "sha256": "1850bab2f5c9a6a8a54b413196bb6fb7d4e2b118921d2d69304bf5ffba770556",
+      "assetUrl": "https://scontent.cdninstagram.com/v/t51.82787-15/910828294_1432567755627389_5337043984390903605_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=dSZpGHiRls8Q7kNvwFo4psq&_nc_oc=AdrAhVgqRgakV-3jNcUnZ-htTA-S9GIQHuhBJt8g-Tw4tHcNSdoblA2c7C4ZhHaF8vU&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=KnEoF7-8ZV5o65eUmesFSA&_nc_ss=7b789&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQS1H9IURD1lSdUdYSI7N198iC-aHPD4_T9wwocIkSxioA&oe=6B0E11E5"
+    },
+    {
+      "file": "C:\\Projects\\prospect-research\\nov22-ten-b\\mazaya-boutique\\assets\\9d79dd6cd3d07703.jpg",
+      "post": "https://www.instagram.com/mazaya_boutiquee/reel/DfpvaxXp-U3/",
+      "alt": "Burgundy Coordinates — public Reel cover published by Mazaya Boutique by Rana",
+      "sha256": "7265a7323caeb11ea0cf6731352a103b6ec23ecba963eca61a2ab1211a47444d",
+      "assetUrl": "https://scontent.cdninstagram.com/v/t51.82787-15/900799708_18606678640064278_8007226378344032436_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=tXSwT_K86-EQ7kNvwFUCeiX&_nc_oc=AdqsCAGodbxtatHQF-3tWl1Prz2-LUtsw8KIb8Gwtdhu4AFsqfooDQGmKZgjfSNg9PM&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=KnEoF7-8ZV5o65eUmesFSA&_nc_ss=7b789&_nc_ct=RQosPBUKFQ4AAAA&oh=00_AQR0rdi26tDIQS3twNAGZYARCaK9QEFKmdUFgdR9zt7XUQ&oe=6B0E2464"
+    },
+    {
+      "file": "C:\\Projects\\prospect-research\\nov22-ten-b\\mazaya-boutique\\assets\\e64f56c0b252ee10.jpg",
+      "post": "https://www.instagram.com/mazaya_boutiquee/reel/DfpnG84oEt3/",
+      "alt": "Chocolate Collar Coat — public Reel cover published by Mazaya Boutique by Rana",
+      "sha256": "9c0da89aa0a7114e9a82d2bef0638b5080b6c5446f622170b2e8d7901e66345a",
+      "assetUrl": "https://scontent.cdninstagram.com/v/t51.82787-15/896155410_18606663733064278_328564115815174773_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=bCxOc7enUJ8Q7kNvwGYXgPw&_nc_oc=AdqXug6xmTcFOkAoog7SJkQX-h6ch5htolSitKPmFuDaTuPeAIBm32f-XLQn5Uq16wg&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=KnEoF7-8ZV5o65eUmesFSA&_nc_ss=7b789&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQTdcbHo6wB91i1HQsfROoA-R20a4fzFUA9Evk-BjmGQaA&oe=6B0E1BFC"
+    },
+    {
+      "file": "C:\\Projects\\prospect-research\\nov22-ten-b\\mazaya-boutique\\assets\\ef14718389b489b1.jpg",
+      "post": "https://www.instagram.com/mazaya_boutiquee/reel/Df2fHbaI6jg/",
+      "alt": "Textured Layer Edit — public Reel cover published by Mazaya Boutique by Rana",
+      "sha256": "7a4866f57245feff7818827cc36941a95a4435235cc91f285219397e4d5b5ff1",
+      "assetUrl": "https://scontent.cdninstagram.com/v/t51.82787-15/911106893_18608270935064278_3456348104379571536_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=i-56ekDr-JsQ7kNvwFX-Uhw&_nc_oc=AdpRF1EK2uBg5Dr99rbz1QC1BKMCCUOQtyLmuk_Veh9McgfY2cIDZ08qkx4JCvKj6BY&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=KnEoF7-8ZV5o65eUmesFSA&_nc_ss=7b789&_nc_ct=RQosPBUKFQ4AAAA&oh=00_AQTDA7l9a_VkqARBXA9mEhpS9gLB07WAJdHB7Rql_AzCrw&oe=6B0E1D07"
+    },
+    {
+      "file": "C:\\Projects\\prospect-research\\nov22-ten-b\\mazaya-boutique\\assets\\fe8e1e3f3c629b01.jpg",
+      "post": "https://www.instagram.com/mazaya_boutiquee/reel/DfmqTPvI_-a/",
+      "alt": "Burgundy Embroidered Jacket — public Reel cover published by Mazaya Boutique by Rana",
+      "sha256": "3393056e09a25a71b9da6866d0bb712ac13b0fab50d444b89449e7c75b7a1f30",
+      "assetUrl": "https://scontent.cdninstagram.com/v/t51.82787-15/892790172_18606321448064278_2984461040310253389_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=A-YAP_DThb8Q7kNvwGQdhnE&_nc_oc=Adq63Ffu287P2-37a5r4KUsrtp-V_PKB9-Khu3NR9zpakfTjKWFZ_r-sQu7Rgso3w0g&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=KnEoF7-8ZV5o65eUmesFSA&_nc_ss=7b789&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQSfgwwTc_q8ZVSyca0jGGBN1szDLV8fq69WU5Z6N2gEyA&oe=6B0E0BFC"
+    }
+  ]
+}
